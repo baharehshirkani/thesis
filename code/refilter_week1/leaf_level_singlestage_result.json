@@ -1,0 +1,17 @@
+{
+  "folder": "only_leaf_threshold_0.3",
+  "gesture_excluded": true,
+  "n_leaf_categories": 137,
+  "n_gt_annotations": 5869,
+  "n_predictions": 12068,
+  "n_unmapped_prompts": 60,
+  "mAP": 11.006519891057756,
+  "AP50": 17.56264060753752,
+  "AP75": 11.562470413665526,
+  "AR100": 17.21311414475093,
+  "reference": {
+    "two-stage hybrid feeder": 11.26,
+    "two-stage leaf-only feeder": 13.36,
+    "supervised DINO+FocalNet-L": 22.6
+  }
+}

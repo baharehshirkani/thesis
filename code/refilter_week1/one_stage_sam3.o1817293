@@ -1,0 +1,64 @@
+### Starting TaskPrologue of job 1817293 on tg092 at Sun Sep 20 08:30:15 PM CEST 2026
+Running on cores 96-127 with governor ondemand
+Sun Sep 20 20:30:15 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   32C    P0             51W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running LLaVa zero-shot (crop only)...
+Loading GT annotations...
+  Leaf categories: 137 (excl. gesture)
+  GT annotations : 5869
+
+loading annotations into memory...
+Done (t=0.02s)
+creating index...
+index created!
+Loading predictions from only_leaf_threshold_0.3 ...
+Traceback (most recent call last):
+  File "/home/woody/iwi5/iwi5380h/thesis/code/refilter_week1/compute_map_leaf_level.py", line 208, in <module>
+    main()
+  File "/home/woody/iwi5/iwi5380h/thesis/code/refilter_week1/compute_map_leaf_level.py", line 141, in main
+    img_id = img_name_to_id.get(d.get("image", fn.replace(".json", ".jpg")))
+AttributeError: 'list' object has no attribute 'get'
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Sun Sep 20 08:30:26 PM CEST 2026
+= Job-ID             : 1817293 on tinygpu
+= Job-Name           : one_stage_sam3
+= Job-Command        : /home/woody/iwi5/iwi5380h/thesis/code/refilter_week1/llava.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/thesis/code/refilter_week1
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:00:15
+= Total RAM usage    : 0.1 GiB of requested  GiB (%)   
+= Node list          : tg092
+= Subm/Elig/Start/End: 2026-09-20T18:48:52 / 2026-09-20T18:48:52 / 2026-09-20T20:30:11 / 2026-09-20T20:30:26
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              25.3G   104.9G   209.7G        N/A      57K     500K   1,000K        N/A    
+    /home/woody           155.7G  1000.0G  1500.0G        N/A     498K   5,000K   7,500K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
