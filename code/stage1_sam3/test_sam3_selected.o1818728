@@ -1,0 +1,115 @@
+### Starting TaskPrologue of job 1818728 on tg083 at Mon Sep 21 10:21:31 PM CEST 2026
+Running on cores 14-15,30-31,46-47,62-63 with governor powersave
+Mon Sep 21 22:21:31 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080        On  |   00000000:DB:00.0 Off |                  N/A |
+| 35%   58C    P8             14W /  300W |       1MiB /  10240MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Python path: /home/woody/iwi5/iwi5380h/sam3_env/bin/python
+Conda env: 
+Setting HuggingFace credentials...
+Running SAM3 Python Script...
+/var/tmp/slurmd_spool/job1818728/slurm_script: line 27: cd: /home/woody/iwi5/iwi5380h/thesis/sam3: No such file or directory
+/home/woody/iwi5/iwi5380h/sam3/sam3/model_builder.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+test images    : 448
+prompts        : 129
+output         : /home/woody/iwi5/iwi5380h/thesis/selected_threshold_0.3
+
+Loading SAM3 ...
+SAM3 loaded
+
+  10/448 | last: 03c53c42-7c0b-464a-7be4-4da56117abfa.jpg -> 16 dets
+  20/448 | last: 050ea774-4b3e-d0e7-39dc-4df32d2e37f3.jpg -> 2 dets
+  30/448 | last: 07762b70-f7e7-239c-c17d-0b534361f82a.jpg -> 7 dets
+  40/448 | last: 09b3a70c-df07-d97a-d7d2-5ce612f8b53c.jpg -> 11 dets
+  50/448 | last: 0d25e48a-801e-46cb-da7f-65950df2c36d.jpg -> 4 dets
+  60/448 | last: 131a4791-afce-9658-fa5a-e6723f1f81ac.jpg -> 10 dets
+  70/448 | last: 160534.jpg -> 161 dets
+  80/448 | last: 165903.jpg -> 190 dets
+  90/448 | last: 166147.jpg -> 19 dets
+  100/448 | last: 1957.5.1.jpg -> 4 dets
+  110/448 | last: 208872.jpg -> 40 dets
+  120/448 | last: 257d348f-5a59-cd3c-43c7-b05c43fad7db.jpg -> 5 dets
+  130/448 | last: 300a8103-d499-dcdf-1ecd-1300ad6fed0c.jpg -> 4 dets
+  140/448 | last: 395914c8-9d2a-60d0-ccd3-b64fc16a75e5.jpg -> 3 dets
+  150/448 | last: 48890aaf-8c83-9951-4409-b5d3a32fd3a1.jpg -> 45 dets
+  160/448 | last: 53e9a75d-9447-b1ba-62ae-2e442bd6fc56.jpg -> 21 dets
+  170/448 | last: 5e3aa84a-cdd2-b13a-00b4-9c3176f4cbae.jpg -> 27 dets
+  180/448 | last: 6a39f692-7426-c3c2-de23-b8d9a16ac274.jpg -> 4 dets
+  190/448 | last: 7a6b8fcd-fac9-a24f-5791-aac2dfe8448a.jpg -> 39 dets
+  200/448 | last: 846605e6-7577-b7eb-9180-4f28593e9b26.jpg -> 6 dets
+  210/448 | last: 8f305fc2-090d-287e-5473-964beaf3fd8d.jpg -> 2 dets
+  220/448 | last: 9946afa3-8098-d05e-54cd-f0c28c6e254d.jpg -> 32 dets
+  230/448 | last: Joconde_ii_0039126.jpg -> 27 dets
+      'cherry': CUDA out of memory. Tried to allocate 3.29 GiB. GPU 0 has a total capacity of 9.64 GiB of which 1.78 GiB is free. Including non-PyTorch memory, this process has 7.86 GiB memory in use. Of the allocated memory 6.93 GiB is allocated by PyTorch, and 677.91 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+      'fruit': CUDA out of memory. Tried to allocate 4.69 GiB. GPU 0 has a total capacity of 9.64 GiB of which 389.44 MiB is free. Including non-PyTorch memory, this process has 9.25 GiB memory in use. Of the allocated memory 8.34 GiB is allocated by PyTorch, and 667.68 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+      'strawberry': CUDA out of memory. Tried to allocate 4.06 GiB. GPU 0 has a total capacity of 9.64 GiB of which 389.44 MiB is free. Including non-PyTorch memory, this process has 9.25 GiB memory in use. Of the allocated memory 7.70 GiB is allocated by PyTorch, and 1.29 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  240/448 | last: SMB_IdentNr948D.jpg -> 8 dets
+  250/448 | last: STAEDEL_stillleben-mit-blumenstrauss-und-vogelnest.jpg -> 94 dets
+  260/448 | last: a4a325a1-5fd7-9897-b978-6714ebc506a8.jpg -> 14 dets
+  270/448 | last: ad7ac4c5-a2da-baa9-eea9-e0f674a3c44b.jpg -> 38 dets
+  280/448 | last: b4a40291-389e-1957-4291-76aef42eec65.jpg -> 117 dets
+  290/448 | last: b977ad97-84d8-88d0-21c1-1734e777f09d.jpg -> 51 dets
+  300/448 | last: be60dde8-867f-94d0-8fdd-310d20f60abe.jpg -> 18 dets
+  310/448 | last: c1c258cc-a001-95b1-75af-62752857a92b.jpg -> 6 dets
+  320/448 | last: c3ab8a26-f5d1-bdd3-d696-2349aefa250d.jpg -> 10 dets
+  330/448 | last: c6fd5fee-0da1-181b-c72c-13b4e1baad01.jpg -> 15 dets
+  340/448 | last: cace328d-81c3-7d61-c808-3089e59dae35.jpg -> 15 dets
+  350/448 | last: d3dd540e-f4d9-f717-bc2f-1bb3f8dd9536.jpg -> 5 dets
+  360/448 | last: d921e99c-ccaa-ed11-b8ea-6827eaf76a00.jpg -> 5 dets
+  370/448 | last: dd083a7a-cf3e-e808-bfea-2da28a0069d0.jpg -> 19 dets
+  380/448 | last: df9e16ec-77c7-2ed5-d8ce-9ec918153a2d.jpg -> 65 dets
+  390/448 | last: e50a5317-94ba-9abc-73d5-d5ce3f643c23.jpg -> 157 dets
+  400/448 | last: ee0f30b1-ebe8-89f2-9094-cf9e0d99c853.jpg -> 7 dets
+  410/448 | last: f5241844-f0f1-5ef2-2a40-d2956a51b1bc.jpg -> 15 dets
+  420/448 | last: f923c092-7699-78a1-3c02-b898d5a08b2b.jpg -> 22 dets
+  430/448 | last: ff76a78b-d9f9-8a91-7883-638631e40994.jpg -> 21 dets
+  440/448 | last: on0140067.jpg -> 139 dets
+
+Done. written=448 skipped(existing)=0
+
+Now run:
+  python ~/thesis/code/refilter_week1/compute_map.py --folder selected_threshold_0.3
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Mon Sep 21 11:55:06 PM CEST 2026
+= Job-ID             : 1818728 on tinygpu
+= Job-Name           : test_sam3_selected
+= Job-Command        : /home/woody/iwi5/iwi5380h/sam3/test_v_sam3_3080.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/sam3
+= Queue/Partition    : work
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 01:33:39
+= Total RAM usage    : 10.6 GiB of requested  GiB (%)   
+= Node list          : tg083
+= Subm/Elig/Start/End: 2026-09-21T21:48:41 / 2026-09-21T21:48:41 / 2026-09-21T22:21:27 / 2026-09-21T23:55:06
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           155.7G  1000.0G  1500.0G        N/A     499K   5,000K   7,500K        N/A    
+    /home/hpc              24.6G   104.9G   209.7G        N/A      57K     500K   1,000K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA GeForce RTX 3080, 00000000:DB:00.0, 3123136, 82 %, 34 %, 9482 MiB, 5605470 ms

@@ -1,0 +1,75 @@
+### Starting TaskPrologue of job 1794850 on tg096 at Fri Aug 28 04:10:48 AM CEST 2026
+Running on cores 32-63 with governor ondemand
+Fri Aug 28 04:10:48 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   38C    P0             54W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Python path: /home/woody/iwi5/iwi5380h/sam3_env/bin/python
+Conda env: /apps/python/3.12-conda
+Setting HuggingFace credentials...
+Running SAM3 Python Script...
+/home/woody/iwi5/iwi5380h/sam3/sam3/model_builder.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SAM3 ...
+SAM3 loaded
+  50 images | last: 194991medium.jpg -> 31 persons
+  100 images | last: 344a53c2-2c46-567e-bb07-2d44f89ccad1.jpg -> 23 persons
+  150 images | last: 6c738393-8ad5-eeb5-6077-d9342a887ef4.jpg -> 17 persons
+  200 images | last: 9def6035-9227-ecc6-70d4-bd431d4e45d4.jpg -> 1 persons
+  250 images | last: _502__011023121362.jpg -> 32 persons
+  300 images | last: b43ad666-51b1-964d-d924-96d38c3ea5c7.jpg -> 1 persons
+  350 images | last: d4e9c82c-c9fc-15ba-111f-4a165720ea7a.jpg -> 7 persons
+  400 images | last: f931af55-89d8-c53c-8b2a-0a925042d55c.jpg -> 2 persons
+  450 images | last: ink_painting_000000000185.jpg -> 2 persons
+  500 images | last: mi08223f03.jpg -> 6 persons
+  550 images | last: oil_painting_000000000623.jpg -> 4 persons
+  600 images | last: oil_painting_000000001037.jpg -> 3 persons
+  650 images | last: oil_painting_000000001499.jpg -> 26 persons
+  700 images | last: oil_painting_000000002391.jpg -> 2 persons
+  750 images | last: oil_painting_000000003007.jpg -> 3 persons
+  800 images | last: page_37_item_16_kitchen.jpg -> 3 persons
+  850 images | last: watercolor_000000000965.jpg -> 5 persons
+Done.
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Fri Aug 28 04:15:32 AM CEST 2026
+= Job-ID             : 1794850 on tinygpu
+= Job-Name           : sam3_person_sensory
+= Job-Command        : /home/woody/iwi5/iwi5380h/sam3/test_v_sam3.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/sam3
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 08:00:00
+= Elapsed runtime    : 00:04:46
+= Total RAM usage    : 11.2 GiB of requested  GiB (%)   
+= Node list          : tg096
+= Subm/Elig/Start/End: 2026-08-26T22:59:48 / 2026-08-26T22:59:48 / 2026-08-28T04:10:46 / 2026-08-28T04:15:32
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/hpc              25.2G   104.9G   209.7G        N/A      54K     500K   1,000K        N/A    
+    /home/woody           146.9G  1000.0G  1500.0G        N/A     490K   5,000K   7,500K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA A100-SXM4-40GB, 00000000:41:00.0, 2751921, 49 %, 15 %, 12728 MiB, 249255 ms
