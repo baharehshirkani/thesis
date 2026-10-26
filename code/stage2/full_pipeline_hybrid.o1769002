@@ -1,0 +1,53 @@
+### Starting TaskPrologue of job 1769002 on tg094 at Wed Aug  5 06:33:28 AM CEST 2026
+Running on cores 0-7,40-63 with governor ondemand
+Wed Aug  5 06:33:28 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   43C    P0             58W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running LLaVa zero-shot (crop only)...
+Traceback (most recent call last):
+  File "/home/woody/iwi5/iwi5380h/thesis/code/stage2/run_full_pipeline.py", line 13, in <module>
+    from pycocotools.coco import COCO
+ModuleNotFoundError: No module named 'pycocotools'
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Wed Aug  5 06:34:17 AM CEST 2026
+= Job-ID             : 1769002 on tinygpu
+= Job-Name           : full_pipeline_hybrid
+= Job-Command        : /home/woody/iwi5/iwi5380h/thesis/code/stage2/llava.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/thesis/code/stage2
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:00:56
+= Total RAM usage    : 0.6 GiB of requested  GiB (%)   
+= Node list          : tg094
+= Subm/Elig/Start/End: 2026-08-04T10:54:22 / 2026-08-04T10:54:22 / 2026-08-05T06:33:21 / 2026-08-05T06:34:17
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           144.0G  1000.0G  1500.0G        N/A     489K   5,000K   7,500K        N/A    
+    /home/hpc              23.7G   104.9G   209.7G        N/A      54K     500K   1,000K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

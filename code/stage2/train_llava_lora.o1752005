@@ -1,0 +1,83 @@
+### Starting TaskPrologue of job 1752005 on tg097 at Sat Jul 18 09:01:11 PM CEST 2026
+Running on cores 32-63 with governor ondemand
+Sat Jul 18 21:01:11 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   37C    P0             59W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running LLaVa zero-shot (crop only)...
+Loading model ...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:16<00:49, 16.37s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:30<00:30, 15.02s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:43<00:14, 14.27s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:45<00:00,  9.13s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:45<00:00, 11.27s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+trainable params: 44,302,336 || all params: 7,611,049,984 || trainable%: 0.5821
+[2026-07-18 21:02:42,321] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+df: /home/hpc/iwi5/iwi5380h/.triton/autotune: No such file or directory
+Warning: The default cache directory for DeepSpeed Triton autotune, /home/hpc/iwi5/iwi5380h/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+[93m [WARNING] [0m Please specify the CUTLASS repo directory as environment variable $CUTLASS_PATH
+/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/torch/utils/cpp_extension.py:28: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+[93m [WARNING] [0m sparse_attn requires a torch version >= 1.5 and < 2.0 but detected 2.1
+[93m [WARNING] [0m using untested triton version (2.1.0), only 1.0.0 is known to be compatible
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+  0%|          | 0/1950 [00:00<?, ?it/s]/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/torch/utils/checkpoint.py:61: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+Traceback (most recent call last):
+  File "/home/woody/iwi5/iwi5380h/thesis/code/stage2/train_llava_lora.py", line 75, in <module>
+    trainer.train()
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/trainer.py", line 2241, in train
+    return inner_training_loop(
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/trainer.py", line 2548, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/trainer.py", line 3740, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/accelerate/accelerator.py", line 2852, in backward
+    loss.backward(**kwargs)
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/torch/_tensor.py", line 492, in backward
+    torch.autograd.backward(
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/torch/autograd/__init__.py", line 251, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn
+  0%|          | 0/1950 [00:04<?, ?it/s]
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Sat Jul 18 09:02:56 PM CEST 2026
+= Job-ID             : 1752005 on tinygpu
+= Job-Name           : train_llava_lora
+= Job-Command        : /home/woody/iwi5/iwi5380h/thesis/code/stage2/llava.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/thesis/code/stage2
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:01:53
+= Total RAM usage    : 15.5 GiB of requested  GiB (%)   
+= Node list          : tg097
+= Subm/Elig/Start/End: 2026-07-18T15:46:47 / 2026-07-18T15:46:47 / 2026-07-18T21:01:03 / 2026-07-18T21:02:56
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           136.3G  1000.0G  1500.0G        N/A     458K   5,000K   7,500K        N/A    
+    /home/hpc              22.9G   104.9G   209.7G        N/A      50K     500K   1,000K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA A100-SXM4-40GB, 00000000:41:00.0, 3551091, 1 %, 0 %, 16086 MiB, 66067 ms

@@ -1,0 +1,56 @@
+### Starting TaskPrologue of job 1776405 on tg092 at Thu Aug 13 10:21:22 PM CEST 2026
+Running on cores 0-31 with governor ondemand
+Thu Aug 13 22:21:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   54C    P0             95W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running Qwen3-VL LoRA training...
+[train] gesture crops: 230  skipped: 0
+    holding the nose   174
+    sniffing           56
+
+[test] gesture crops: 35  skipped: 0
+    holding the nose   27
+    sniffing           8
+
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Thu Aug 13 10:21:31 PM CEST 2026
+= Job-ID             : 1776405 on tinygpu
+= Job-Name           : build_gesture_crops
+= Job-Command        : /home/woody/iwi5/iwi5380h/thesis/code/stage2/qwen.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/thesis/code/stage2
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:00:10
+= Total RAM usage    : 0.1 GiB of requested  GiB (%)   
+= Node list          : tg092
+= Subm/Elig/Start/End: 2026-08-13T22:00:25 / 2026-08-13T22:00:25 / 2026-08-13T22:21:21 / 2026-08-13T22:21:31
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           144.0G  1000.0G  1500.0G        N/A     489K   5,000K   7,500K        N/A    
+    /home/hpc              25.2G   104.9G   209.7G        N/A      54K     500K   1,000K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

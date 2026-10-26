@@ -1,0 +1,56 @@
+### Starting TaskPrologue of job 1751968 on tg095 at Sat Jul 18 02:56:07 PM CEST 2026
+Running on cores 32-63 with governor ondemand
+Sat Jul 18 14:56:07 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   42C    P0             58W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running LLaVa zero-shot (crop only)...
+[transformers] Disabling PyTorch because PyTorch >= 2.4 is required but found 2.1.2
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Traceback (most recent call last):
+  File "/home/woody/iwi5/iwi5380h/thesis/code/stage2/train_llava_lora.py", line 10, in <module>
+    from peft import LoraConfig, get_peft_model
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/peft/__init__.py", line 17, in <module>
+    from .auto import (
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/peft/auto.py", line 32, in <module>
+    from .peft_model import (
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/peft/peft_model.py", line 42, in <module>
+    from peft.tuners.lora.variants import get_alora_offsets_for_forward, get_alora_offsets_for_generate
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/peft/tuners/__init__.py", line 53, in <module>
+    from .peanut import PeanutConfig, PeanutModel
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/peft/tuners/peanut/__init__.py", line 17, in <module>
+    from .config import PeanutConfig
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/peft/tuners/peanut/config.py", line 19, in <module>
+    from transformers.activations import ACT2FN
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/activations.py", line 22, in <module>
+    from .integrations.hub_kernels import use_kernel_forward_from_hub
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/integrations/hub_kernels.py", line 26, in <module>
+    from ..conversion_mapping import get_checkpoint_conversion_mapping, register_checkpoint_conversion_mapping
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/conversion_mapping.py", line 21, in <module>
+    from .core_model_loading import (
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/core_model_loading.py", line 33, in <module>
+    from .integrations.accelerate import get_device, offload_weight
+  File "/home/woody/iwi5/iwi5380h/software/private/conda/envs/py310_llava/lib/python3.10/site-packages/transformers/integrations/accelerate.py", line 62, in <module>
+    ) -> tuple[int, list[str], list[nn.Module]]:
+NameError: name 'nn' is not defined
+Script Completed.
