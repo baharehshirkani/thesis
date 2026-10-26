@@ -1,0 +1,50 @@
+### Starting TaskPrologue of job 1798785 on tg097 at Tue Sep  1 11:07:35 AM CEST 2026
+Running on cores 32-63 with governor ondemand
+Tue Sep  1 11:07:35 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   35C    P0             58W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running Qwen3-VL LoRA training...
+python: can't open file '/home/woody/iwi5/iwi5380h/thesis/code/stage2_sensory/train_sensory_qwen_lora.py.py': [Errno 2] No such file or directory
+Script Completed.
+=== JOB_STATISTICS ===
+=== current date     : Tue Sep  1 11:07:40 AM CEST 2026
+= Job-ID             : 1798785 on tinygpu
+= Job-Name           : train_sensory_qwen_lora.py
+= Job-Command        : /home/woody/iwi5/iwi5380h/thesis/code/stage2_sensory/qwen.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/thesis/code/stage2_sensory
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:00:05
+= Total RAM usage    : 0.0 GiB of requested  GiB (%)   
+= Node list          : tg097
+= Subm/Elig/Start/End: 2026-08-30T20:51:44 / 2026-08-30T20:51:44 / 2026-09-01T11:07:35 / 2026-09-01T11:07:40
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           153.1G  1000.0G  1500.0G        N/A     497K   5,000K   7,500K        N/A    
+    /home/hpc              25.0G   104.9G   209.7G        N/A      54K     500K   1,000K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]

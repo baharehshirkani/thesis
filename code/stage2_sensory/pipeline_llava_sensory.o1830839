@@ -1,0 +1,49 @@
+### Starting TaskPrologue of job 1830839 on tg094 at Sun Oct  4 06:28:22 PM CEST 2026
+Running on cores 64-95 with governor ondemand
+Sun Oct  4 18:28:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   41C    P0             57W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Activating Conda Environment...
+Running LLaVa zero-shot (crop only)...
+[2026-10-04T18:28:25.260] error: *** JOB 1830839 ON tg094 CANCELLED AT 2026-10-04T18:28:25 DUE to SIGNAL Terminated ***
+=== JOB_STATISTICS ===
+=== current date     : Sun Oct  4 06:28:28 PM CEST 2026
+= Job-ID             : 1830839 on tinygpu
+= Job-Name           : pipeline_llava_sensory
+= Job-Command        : /home/woody/iwi5/iwi5380h/thesis/code/stage2_sensory/pipeline_llava_sensory.sh
+= Initial workdir    : /home/woody/iwi5/iwi5380h/thesis/code/stage2_sensory
+= Queue/Partition    : a100
+= Slurm account      : iwi5 with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:00:13
+= Total RAM usage    : 0.1 GiB of requested  GiB (%)   
+= Node list          : tg094
+= Subm/Elig/Start/End: 2026-10-04T18:28:11 / 2026-10-04T18:28:11 / 2026-10-04T18:28:12 / 2026-10-04T18:28:25
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody           155.8G  1000.0G  1500.0G        N/A     499K   5,000K   7,500K        N/A    
+    /home/hpc              25.2G   104.9G   209.7G        N/A      59K     500K   1,000K        N/A    
+    /home/vault             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
