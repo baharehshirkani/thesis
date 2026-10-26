@@ -1,0 +1,90 @@
+=================================================================
+SAM3 vs ODOR EVALUATION REPORT
+=================================================================
+Images processed      : 448
+Images skipped (no GT): 4284
+NMS IoU threshold     : 0.5
+Match IoU threshold   : 0.5
+Total GT boxes        : 5869
+Total SAM3 (post-NMS) : 9076
+Total TP matches      : 3717
+
+Overall Precision     : 0.409
+Overall Recall        : 0.633
+Overall F1            : 0.497
+
+-----------------------------------------------------------------
+RECALL PER SUPERCATEGORY  (sorted worst → best)
+-----------------------------------------------------------------
+  Supercategory           Recall     TP     GT
+  ----------------------  ------  -----  -----
+  gesture                    N/A      0      0
+  misc                     0.012      1     84
+  clothing                 0.132      5     38
+  invertebrate             0.143      1      7
+  vegetable                0.325    118    363
+  smoking equipment        0.395    114    289
+  seafood                  0.409     27     66
+  smoke-related            0.419     67    160
+  reptile/amphibia         0.444      8     18
+  fish                     0.513     57    111
+  fruit                    0.544    640   1177
+  bird                     0.675     83    123
+  flower                   0.679   1100   1621
+  nut                      0.685     76    111
+  food                     0.730     89    122
+  jewellery                0.750     51     68
+  drinking vessel          0.783    264    337
+  insect                   0.785    106    135
+  mammal                   0.876    910   1039
+
+-----------------------------------------------------------------
+PRECISION PER PROMPT  (sorted worst → best)
+-----------------------------------------------------------------
+  Prompt                     → Supercat               Prec     TP   Pred
+  -------------------------  ----------------------  -----  -----  -----
+  animal corpse              misc                    0.000      0      8
+  belt                       clothing                0.000      0     51
+  candle                     lighting                0.000      0     27
+  hand fan                   misc                    0.000      0      2
+  handkerchief               misc                    0.000      0      8
+  incense burner             smoke-related           0.000      0      3
+  lamp                       lamp                    0.000      0     26
+  oil lamp                   lighting                0.000      0     16
+  torch                      lighting                0.000      0      1
+  watch                      misc                    0.000      0      4
+  wig                        misc                    0.000      0     49
+  barrel                     drinking vessel         0.015      1     65
+  dead animal                misc                    0.018      1     55
+  invertebrate               invertebrate            0.083      1     12
+  food                       food                    0.107     89    832
+  gloves                     clothing                0.116      5     43
+  pot                        drinking vessel         0.136     19    140
+  tobacco pipe               smoking equipment       0.136      3     22
+  bird                       bird                    0.167     83    497
+  jewellery                  jewellery               0.176     51    289
+  clay pipe                  smoking equipment       0.250      3     12
+  snake                      reptile/amphibia        0.250      2      8
+  seafood                    seafood                 0.278     27     97
+  chimney                    smoke-related           0.299     62    207
+  ashtray                    smoking equipment       0.343     24     70
+  vegetable                  vegetable               0.365    118    323
+  fruit                      fruit                   0.395    640   1620
+  glass                      drinking vessel         0.397     71    179
+  cigar                      smoking equipment       0.458     22     48
+  churchwarden pipe          smoking equipment       0.466     54    116
+  meerschaum pipe            smoking equipment       0.467      7     15
+  fire                       smoke-related           0.500      5     10
+  fish                       fish                    0.500     50    100
+  whale                      fish                    0.500      7     14
+  insect                     insect                  0.515    106    206
+  flower                     flower                  0.519   1100   2119
+  bottle                     drinking vessel         0.561     32     57
+  mammal                     mammal                  0.644    910   1413
+  cup                        drinking vessel         0.681     47     69
+  nut                        nut                     0.697     76    109
+  jug                        drinking vessel         0.740     94    127
+  amphibian                  reptile/amphibia        1.000      1      1
+  frog                       reptile/amphibia        1.000      3      3
+  reptile                    reptile/amphibia        1.000      2      2
+  tobacco                    smoking equipment       1.000      1      1
