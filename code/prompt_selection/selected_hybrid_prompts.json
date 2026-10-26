@@ -1,0 +1,403 @@
+{
+  "default_for_others": "super",
+  "greedy": false,
+  "selection_map": 0.20061126816624095,
+  "baseline_map": 0.10465656835920914,
+  "decisions": {
+    "bird": {
+      "choice": "super",
+      "reason": "options identical",
+      "ap_super": null,
+      "ap_concrete": null
+    },
+    "clothing": {
+      "choice": "concrete",
+      "ap_super": 4.002421464986317e-06,
+      "ap_concrete": 0.01611408299893235
+    },
+    "drinking vessel": {
+      "choice": "concrete",
+      "ap_super": 0.0,
+      "ap_concrete": 0.326083356959436
+    },
+    "fish": {
+      "choice": "super",
+      "ap_super": 0.32690788914208074,
+      "ap_concrete": 0.32197588188949194
+    },
+    "flower": {
+      "choice": "concrete",
+      "ap_super": 0.21772909407106955,
+      "ap_concrete": 0.2718739776974934
+    },
+    "food": {
+      "choice": "super",
+      "ap_super": 0.19479016291662618,
+      "ap_concrete": 0.1643830759763145
+    },
+    "fruit": {
+      "choice": "concrete",
+      "ap_super": 0.15831799439395347,
+      "ap_concrete": 0.19079834636573625
+    },
+    "insect": {
+      "choice": "concrete",
+      "ap_super": 0.1101805702400771,
+      "ap_concrete": 0.2765044551444283
+    },
+    "invertebrate": {
+      "choice": "concrete",
+      "ap_super": 0.0,
+      "ap_concrete": 0.12805280528052804
+    },
+    "jewellery": {
+      "choice": "concrete",
+      "ap_super": 0.008415622339832021,
+      "ap_concrete": 0.12738151725014932
+    },
+    "mammal": {
+      "choice": "concrete",
+      "ap_super": 0.07367384962704503,
+      "ap_concrete": 0.5758924181865588
+    },
+    "misc": {
+      "choice": "concrete",
+      "ap_super": 0.0,
+      "ap_concrete": 0.005394829939310295
+    },
+    "nut": {
+      "choice": "super",
+      "ap_super": 0.014951327065479657,
+      "ap_concrete": 0.012823519194024666
+    },
+    "reptile/amphibia": {
+      "choice": "concrete",
+      "ap_super": 0.24389438943894387,
+      "ap_concrete": 0.3321782178217822
+    },
+    "seafood": {
+      "choice": "super",
+      "ap_super": 0.0645484412432258,
+      "ap_concrete": 0.06412144221940991
+    },
+    "smoke-related": {
+      "choice": "concrete",
+      "ap_super": 0.007846353515457661,
+      "ap_concrete": 0.09614467640650678
+    },
+    "smoking equipment": {
+      "choice": "concrete",
+      "ap_super": 0.0,
+      "ap_concrete": 0.17144696329111786
+    },
+    "vegetable": {
+      "choice": "concrete",
+      "ap_super": 0.096162399591809,
+      "ap_concrete": 0.12554322482424635
+    }
+  },
+  "per_supercategory": {
+    "bird": [
+      "bird"
+    ],
+    "clothing": [
+      "belt",
+      "gloves"
+    ],
+    "drinking vessel": [
+      "jug",
+      "bottle",
+      "cup",
+      "glass",
+      "barrel",
+      "pot"
+    ],
+    "fish": [
+      "fish"
+    ],
+    "flower": [
+      "anemone",
+      "bellflower",
+      "carnation",
+      "chess flower",
+      "columbine",
+      "cornflower",
+      "daffodil",
+      "dahlia",
+      "daisy",
+      "dandelion",
+      "flower",
+      "forget-me-not",
+      "geranium",
+      "heliotrope",
+      "hyacinth",
+      "iris",
+      "jasmine",
+      "lilac",
+      "lily",
+      "lily of the valley",
+      "matthiola",
+      "neroli",
+      "peony",
+      "petunia",
+      "poppy",
+      "ranunculus",
+      "rose",
+      "snowflake",
+      "tulip",
+      "violet"
+    ],
+    "food": [
+      "food"
+    ],
+    "fruit": [
+      "apple",
+      "apricot",
+      "blackberry",
+      "cherry",
+      "currant",
+      "fig",
+      "fruit",
+      "grapes",
+      "lemon",
+      "melon",
+      "orange",
+      "peach",
+      "pear",
+      "physalis",
+      "plum",
+      "pomegranate",
+      "strawberry"
+    ],
+    "insect": [
+      "ant",
+      "bug",
+      "butterfly",
+      "caterpillar",
+      "dragonfly",
+      "fly",
+      "insect",
+      "moth"
+    ],
+    "invertebrate": [
+      "snail"
+    ],
+    "jewellery": [
+      "bracelet",
+      "earring",
+      "jewellery",
+      "necklace",
+      "pomander",
+      "ring"
+    ],
+    "mammal": [
+      "big cat",
+      "camel",
+      "cat",
+      "cow",
+      "deer",
+      "dog",
+      "donkey",
+      "goat",
+      "horse",
+      "mammal",
+      "monkey",
+      "pig",
+      "rabbit",
+      "sheep"
+    ],
+    "misc": [
+      "animal corpse",
+      "dead animal",
+      "hand fan",
+      "handkerchief",
+      "watch",
+      "wig"
+    ],
+    "nut": [
+      "nut"
+    ],
+    "reptile/amphibia": [
+      "reptile",
+      "amphibian",
+      "snake",
+      "lizard",
+      "frog"
+    ],
+    "seafood": [
+      "seafood"
+    ],
+    "smoke-related": [
+      "incense burner",
+      "chimney",
+      "fire"
+    ],
+    "smoking equipment": [
+      "clay pipe",
+      "meerschaum pipe",
+      "churchwarden pipe",
+      "tobacco pipe",
+      "ashtray",
+      "tobacco",
+      "matchbox",
+      "cigar"
+    ],
+    "vegetable": [
+      "artichoke",
+      "asparagus",
+      "cabbage",
+      "carrot",
+      "cauliflower",
+      "celery",
+      "garlic",
+      "mushroom",
+      "olive",
+      "onion",
+      "pepper",
+      "pumpkin",
+      "radish",
+      "spring onion",
+      "vegetable"
+    ],
+    "gesture": [
+      "gesture"
+    ],
+    "lamp": [
+      "lamp"
+    ],
+    "lighting": [
+      "lighting"
+    ]
+  },
+  "prompts": [
+    "amphibian",
+    "anemone",
+    "animal corpse",
+    "ant",
+    "apple",
+    "apricot",
+    "artichoke",
+    "ashtray",
+    "asparagus",
+    "barrel",
+    "bellflower",
+    "belt",
+    "big cat",
+    "bird",
+    "blackberry",
+    "bottle",
+    "bracelet",
+    "bug",
+    "butterfly",
+    "cabbage",
+    "camel",
+    "carnation",
+    "carrot",
+    "cat",
+    "caterpillar",
+    "cauliflower",
+    "celery",
+    "cherry",
+    "chess flower",
+    "chimney",
+    "churchwarden pipe",
+    "cigar",
+    "clay pipe",
+    "columbine",
+    "cornflower",
+    "cow",
+    "cup",
+    "currant",
+    "daffodil",
+    "dahlia",
+    "daisy",
+    "dandelion",
+    "dead animal",
+    "deer",
+    "dog",
+    "donkey",
+    "dragonfly",
+    "earring",
+    "fig",
+    "fire",
+    "fish",
+    "flower",
+    "fly",
+    "food",
+    "forget-me-not",
+    "frog",
+    "fruit",
+    "garlic",
+    "geranium",
+    "gesture",
+    "glass",
+    "gloves",
+    "goat",
+    "grapes",
+    "hand fan",
+    "handkerchief",
+    "heliotrope",
+    "horse",
+    "hyacinth",
+    "incense burner",
+    "insect",
+    "iris",
+    "jasmine",
+    "jewellery",
+    "jug",
+    "lamp",
+    "lemon",
+    "lighting",
+    "lilac",
+    "lily",
+    "lily of the valley",
+    "lizard",
+    "mammal",
+    "matchbox",
+    "matthiola",
+    "meerschaum pipe",
+    "melon",
+    "monkey",
+    "moth",
+    "mushroom",
+    "necklace",
+    "neroli",
+    "nut",
+    "olive",
+    "onion",
+    "orange",
+    "peach",
+    "pear",
+    "peony",
+    "pepper",
+    "petunia",
+    "physalis",
+    "pig",
+    "plum",
+    "pomander",
+    "pomegranate",
+    "poppy",
+    "pot",
+    "pumpkin",
+    "rabbit",
+    "radish",
+    "ranunculus",
+    "reptile",
+    "ring",
+    "rose",
+    "seafood",
+    "sheep",
+    "snail",
+    "snake",
+    "snowflake",
+    "spring onion",
+    "strawberry",
+    "tobacco",
+    "tobacco pipe",
+    "tulip",
+    "vegetable",
+    "violet",
+    "watch",
+    "wig"
+  ]
+}
