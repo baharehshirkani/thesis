@@ -16,8 +16,8 @@ stages instead of one trained detector:
    writes the correct one, for example *pig*. Evaluated zero-shot and after
    LoRA fine-tuning.
 
-Datasets: **ODOR** (olfactory objects in artworks) and **SensoryArt** (sensory
-gestures). Neither is included here; see *Data* below.
+Datasets: **ODOR**, the Object Detection for Olfactory References dataset, and
+**SensoryArt**, which annotates sensory gestures. Neither is included here; see *Data* below.
 
 ## Main results
 
