@@ -1,0 +1,87 @@
+======================================================================
+PROMPT -> ODOR SUPERCATEGORY MAPPING REPORT
+======================================================================
+
+SAM3 unique prompts in data : 47
+ODOR supercategories        : 21
+Mapped entries              : 49
+
+----------------------------------------------------------------------
+FULL MAPPING (SAM3 prompt -> ODOR supercategory)
+----------------------------------------------------------------------
+  amphibian                 -> reptile/amphibia
+  animal corpse             -> misc
+  ashtray                   -> smoking equipment
+  barrel                    -> drinking vessel
+  belt                      -> clothing
+  bird                      -> bird
+  bottle                    -> drinking vessel
+  candle                    -> lighting
+  chimney                   -> smoke-related
+  churchwarden pipe         -> smoking equipment
+  cigar                     -> smoking equipment
+  clay pipe                 -> smoking equipment
+  cup                       -> drinking vessel
+  dead animal               -> misc
+  fire                      -> smoke-related
+  fish                      -> fish
+  flower                    -> flower
+  food                      -> food
+  frog                      -> reptile/amphibia
+  fruit                     -> fruit
+  gas lamp                  -> lighting
+  glass                     -> drinking vessel
+  gloves                    -> clothing
+  hand fan                  -> misc
+  handkerchief              -> misc
+  incense burner            -> smoke-related
+  insect                    -> insect
+  invertebrate              -> invertebrate
+  jewellery                 -> jewellery
+  jug                       -> drinking vessel
+  lamp                      -> lamp
+  lizard                    -> reptile/amphibia
+  mammal                    -> mammal
+  matchbox                  -> smoking equipment
+  meerschaum pipe           -> smoking equipment
+  nut                       -> nut
+  oil lamp                  -> lighting
+  person                    -> gesture
+  pot                       -> drinking vessel
+  reptile                   -> reptile/amphibia
+  seafood                   -> seafood
+  snake                     -> reptile/amphibia
+  tobacco                   -> smoking equipment
+  tobacco pipe              -> smoking equipment
+  torch                     -> lighting
+  vegetable                 -> vegetable
+  watch                     -> misc
+  whale                     -> fish
+  wig                       -> misc
+
+Validation: OK - all SAM3 prompts mapped to valid ODOR supercategories.
+
+----------------------------------------------------------------------
+ODOR supercategories covered by your prompts:
+----------------------------------------------------------------------
+  [covered]  bird
+  [covered]  clothing
+  [covered]  drinking vessel
+  [covered]  fish
+  [covered]  flower
+  [covered]  food
+  [covered]  fruit
+  [covered]  gesture
+  [covered]  insect
+  [covered]  invertebrate
+  [covered]  jewellery
+  [covered]  lamp
+  [covered]  lighting
+  [covered]  mammal
+  [covered]  misc
+  [covered]  nut
+  [covered]  reptile/amphibia
+  [covered]  seafood
+  [covered]  smoke-related
+  [covered]  smoking equipment
+  [covered]  vegetable
